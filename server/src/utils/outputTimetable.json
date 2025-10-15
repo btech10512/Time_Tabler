@@ -1,0 +1,3512 @@
+[
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "A",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS101",
+    "section": "B",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "A",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room1"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS102",
+    "section": "B",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac3",
+    "roomId": "room2"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS103L",
+    "section": "A",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac1",
+    "roomId": "room3"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Mon",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Tue",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Wed",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Thu",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 1,
+    "periodTime": "8:00-8:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 2,
+    "periodTime": "9:00-9:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 3,
+    "periodTime": "10:00-10:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 4,
+    "periodTime": "11:00-11:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 5,
+    "periodTime": "12:00-12:50",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 6,
+    "periodTime": "1:30-2:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 7,
+    "periodTime": "2:30-3:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 8,
+    "periodTime": "3:30-4:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  },
+  {
+    "courseCode": "CS104L",
+    "section": "B",
+    "day": "Fri",
+    "period": 9,
+    "periodTime": "4:30-5:20",
+    "facultyId": "fac2",
+    "roomId": "room4"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Data Structures",
+      "type": "theory",
+      "sections": ["A", "B"]
+    },
+    {
+      "code": "CS102",
+      "name": "Algorithms",
+      "type": "theory",
+      "sections": ["A", "B"]
+    },
+    {
+      "code": "CS103L",
+      "name": "Data Structures Lab",
+      "type": "lab",
+      "sections": ["A"]
+    },
+    {
+      "code": "CS104L",
+      "name": "Algorithms Lab",
+      "type": "lab",
+      "sections": ["B"]
+    }
+  ],
+  "faculties": [
+    {
+      "_id": "fac1",
+      "name": "Prof. Ankit",
+      "canTeach": ["CS101", "CS103L"]
+    },
+    {
+      "_id": "fac2",
+      "name": "Prof. Riya",
+      "canTeach": ["CS102", "CS104L"]
+    },
+    {
+      "_id": "fac3",
+      "name": "Prof. Rahul",
+      "canTeach": ["CS101", "CS102"]
+    }
+  ],
+  "rooms": [
+    { "_id": "room1", "name": "Room101", "type": "lecture" },
+    { "_id": "room2", "name": "Room102", "type": "lecture" },
+    { "_id": "room3", "name": "Lab201", "type": "lab" },
+    { "_id": "room4", "name": "Lab202", "type": "lab" }
+  ],
+  "sections": ["A", "B"]
+}
